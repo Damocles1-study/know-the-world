@@ -4,7 +4,16 @@
 
 一本本地电子书。**双击 `index.html` 就能读**，不需要网络、不需要服务器、不需要安装任何东西。
 
+[![从「排队两小时」的例子开始，比较到达现场和已经排完一段时间时的两次选择。](./docs-preview/screen.jpg)](https://damocles1-study.github.io/know-the-world/#/v1/oppcost)
+
+*页面截图 · 从「排队两小时」的例子开始，比较到达现场和已经排完一段时间时的两次选择。 点击图片进入页面。*
+
+<details>
+<summary>展开图解</summary>
+
 [![机会成本与沉没成本，排两小时队的两次选择](./docs-preview/guide.svg)](https://damocles1-study.github.io/know-the-world/#/v1/oppcost)
+
+</details>
 
 ## 免费奶茶值不值得排队？
 
