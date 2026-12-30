@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" font-family="Microsoft YaHei, PingFang SC, Heiti SC, sans-serif"><title>已经排了 90 分钟，还要等吗？</title>
+<rect x="0" y="0" width="1000" height="404" rx="16" fill="#fcf8f1" stroke="none"/>
+<rect x="37" y="30" width="7" height="36" rx="3" fill="#bf511f" stroke="none"/>
+<text x="61" y="60" fill="#172e43" font-size="34" font-weight="700" text-anchor="start">已经排了 90 分钟，还要等吗？</text>
+<text x="61" y="98" fill="#486278" font-size="21" font-weight="500" text-anchor="start">免费奶茶需要排队两小时。把时间线划开，看看现在还能选择什么。</text>
+<text x="956" y="56" fill="#bf511f" font-size="19" font-weight="600" text-anchor="end">原理示意</text>
+<path d="M39 119L961 119" fill="none" stroke="#d5dfdf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="60" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="95" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="130" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="165" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="200" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="235" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="270" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="305" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="340" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="375" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="410" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="445" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="480" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="515" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="550" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="585" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="620" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="655" y="212" width="30" height="25" rx="4" fill="#c4b9a8" stroke="none"/>
+<rect x="690" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<rect x="725" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<rect x="760" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<rect x="795" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<rect x="830" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<rect x="865" y="212" width="30" height="25" rx="4" fill="#056959" stroke="none"/>
+<path d="M687 175L687 275" fill="none" stroke="#bf511f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="687" cy="225" r="7" fill="#bf511f" stroke="#fff" stroke-width="2"/>
+<text x="56" y="194" fill="#486278" font-size="21" font-weight="500" text-anchor="start">开始排队</text>
+<text x="687" y="161" fill="#bf511f" font-size="23" font-weight="700" text-anchor="middle">现在</text>
+<text x="373" y="195" fill="#172e43" font-size="23" font-weight="600" text-anchor="middle">已经等了 90 分钟</text>
+<text x="800" y="195" fill="#056959" font-size="21" font-weight="600" text-anchor="middle">再等 30 分钟</text>
+<text x="56" y="269" fill="#486278" font-size="20" font-weight="500" text-anchor="start">0 分钟</text>
+<text x="687" y="298" fill="#bf511f" font-size="20" font-weight="600" text-anchor="middle">90 分钟</text>
+<text x="916" y="269" fill="#486278" font-size="20" font-weight="500" text-anchor="end">120 分钟</text>
+<path d="M921 193L929 234H954L961 193Z" fill="#f3c379" stroke="#056959" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M916 193H965M941 192L948 168H961" fill="none" stroke="#056959" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="934" cy="226" r="3" fill="#172e43" stroke="none" stroke-width="0"/>
+<circle cx="942" cy="220" r="3" fill="#172e43" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="226" r="3" fill="#172e43" stroke="none" stroke-width="0"/>
+<path d="M60 299V311H681M695 311H900V299" fill="none" stroke="#d5dfdf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="60" y="344" fill="#bf511f" font-size="22" font-weight="700" text-anchor="start">沉没成本</text>
+<text x="60" y="381" fill="#172e43" font-size="21" font-weight="500" text-anchor="start">过去的 90 分钟，无论走留都收不回。</text>
+<text x="511" y="344" fill="#056959" font-size="22" font-weight="700" text-anchor="start">机会成本</text>
+<text x="511" y="381" fill="#172e43" font-size="21" font-weight="500" text-anchor="start">再等半小时，你会放弃什么更想做的事？</text>
+</svg>
