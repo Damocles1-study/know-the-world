@@ -166,7 +166,17 @@ function render(q){
 }
 qi.oninput = e => render(e.target.value);
 $('#btn-search').onclick = openS;
-box.onclick = e => { if(e.target===box) closeS(); };
+box.onclick = e => {
+  if(e.target===box){ closeS(); return; }
+  const link=e.target.closest('#results a');
+  if(!link || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+  closeS();
+  if(link.hash===location.hash){
+    e.preventDefault();
+    const entry=document.getElementById(link.hash.split('/')[2]);
+    if(entry) entry.scrollIntoView();
+  }
+};
 $('#btn-random').onclick = ()=>{
   const pool = ALL(), un = pool.filter(i=>!read.has(i.id));
   const i = (un.length?un:pool)[Math.floor(Math.random()*(un.length||pool.length))];
@@ -183,7 +193,7 @@ addEventListener('keydown', e=>{
       e.preventDefault(); sel = Math.max(0,Math.min(hits.length-1, sel+(e.key==='ArrowDown'?1:-1)));
       const as = $('#results').children; [...as].forEach((a,i)=>a.classList.toggle('sel',i===sel)); as[sel]?.scrollIntoView({block:'nearest'});
     }
-    if(e.key==='Enter' && hits[sel]){ location.hash = `#/${hits[sel].v}/${hits[sel].id}`; closeS(); }
+    if(e.key==='Enter' && hits[sel] && !e.isComposing && e.target===qi){ e.preventDefault(); $('#results').children[sel].click(); }
     return;
   }
   if(e.target.tagName==='INPUT') return;
